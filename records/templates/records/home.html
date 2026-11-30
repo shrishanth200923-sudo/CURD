@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #f0f0f0; }
+        a.btn { padding: 5px 10px; background: #2563eb; color: white; text-decoration: none; border-radius: 4px; }
+        a.del { background: #dc2626; }
+    </style>
+</head>
+<body>
+    <h1>Student Records</h1>
+    <p><a class="btn" href="{% url 'create' %}">+ Add Student</a></p>
+    <table>
+        <tr>
+            <th>ID</th><th>Full Name</th><th>Register No</th><th>Email</th><th>Course</th><th>Age</th><th>Actions</th>
+        </tr>
+        {% for s in data %}
+        <tr>
+            <td>{{ s.id }}</td>
+            <td>{{ s.full_name }}</td>
+            <td>{{ s.register_no }}</td>
+            <td>{{ s.email }}</td>
+            <td>{{ s.course }}</td>
+            <td>{{ s.age }}</td>
+            <td>
+                <a class="btn" href="{% url 'update' s.id %}">Edit</a>
+                <a class="btn del" href="{% url 'remove' s.id %}">Delete</a>
+            </td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="7">No students yet.</td></tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
