@@ -26,6 +26,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 <img width="1917" height="963" alt="Screenshot 2026-11-30 182303" src="https://github.com/user-attachments/assets/acb636f5-ddba-4a11-a919-5e3422f0fb7f" />
 <img width="1917" height="968" alt="Screenshot 2026-11-30 182401" src="https://github.com/user-attachments/assets/aac26fdd-e88e-41e2-81d1-43b94cd5cad3" />
 <img width="1917" height="917" alt="Screenshot 2026-11-30 181929" src="https://github.com/user-attachments/assets/4b19dd20-eee9-47e9-81b6-f7dc9b372473" />
+<img width="1913" height="967" alt="Screenshot 2026-11-30 182328" src="https://github.com/user-attachments/assets/83998d78-5ea5-426b-ae63-00d5bde43dc2" />
 
 
 
